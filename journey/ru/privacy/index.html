@@ -1,13 +1,58 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Политика конфиденциальности Journey</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: #fff;
+    --ink: #293b30;
+    --muted: #576559;
+    --accent: #994a31;
+    --line: #c3c6b9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #151b19;
+      --ink: #f1efe3;
+      --muted: #b4c0b6;
+      --accent: #ffad88;
+      --line: #57635c;
+    }
+  }
+  body {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: clamp(2rem, 7vw, 5rem) 1.25rem 4rem;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1.0625rem/1.6 system-ui, sans-serif;
+    overflow-wrap: anywhere;
+  }
+  h1, h2 {
+    font-family: Georgia, serif;
+    text-wrap: balance;
+    line-height: 1.2;
+  }
+  h1 { margin: 0; font-size: clamp(1.625rem, 5vw, 2.5rem); font-weight: 400; }
+  time {
+    display: block;
+    margin-top: .5rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .9rem;
+  }
+  h2 { margin: 1.75rem 0 .625rem; font-size: 1.375rem; }
+  p { margin: 0 0 .75rem; }
+  a { color: var(--accent); text-underline-offset: .18em; }
+</style>
 </head>
 <body>
 <h1>Политика конфиденциальности Journey</h1>
-<p>13 декабря 2026 года</p>
+<time datetime="2026-12-13">13 декабря 2026 года</time>
 <h2>Зачем нужен доступ к шагам</h2>
 <p>С вашего разрешения Journey получает из Health Connect количество шагов за каждый день, начиная со дня старта путешествия. По этим данным приложение рассчитывает пройденное расстояние, показывает ваше положение на виртуальном маршруте и открывает истории.</p>
 <p>Приложение не записывает данные в Health Connect и не запрашивает доступ к геолокации.</p>
@@ -22,6 +67,6 @@
 <p>В настройках Android выберите «Приложения» → Journey → «Хранилище» → «Очистить данные». Если вы восстановите приложение из резервной копии, сохранённый прогресс может появиться снова.</p>
 <p>Исходные записи о шагах останутся в Health Connect. Их можно удалить там отдельно.</p>
 <h2>Как связаться с разработчиком</h2>
-<p>По вопросам конфиденциальности пишите на nikita.pivkin.dev@gmail.com.</p>
+<p>По вопросам конфиденциальности пишите на <a href="mailto:nikita.pivkin.dev@gmail.com">nikita.pivkin.dev@gmail.com</a>.</p>
 </body>
 </html>

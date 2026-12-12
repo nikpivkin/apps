@@ -1,13 +1,58 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Journey Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: #fff;
+    --ink: #293b30;
+    --muted: #576559;
+    --accent: #994a31;
+    --line: #c3c6b9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #151b19;
+      --ink: #f1efe3;
+      --muted: #b4c0b6;
+      --accent: #ffad88;
+      --line: #57635c;
+    }
+  }
+  body {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: clamp(2rem, 7vw, 5rem) 1.25rem 4rem;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1.0625rem/1.6 system-ui, sans-serif;
+    overflow-wrap: anywhere;
+  }
+  h1, h2 {
+    font-family: Georgia, serif;
+    text-wrap: balance;
+    line-height: 1.2;
+  }
+  h1 { margin: 0; font-size: clamp(1.625rem, 5vw, 2.5rem); font-weight: 400; }
+  time {
+    display: block;
+    margin-top: .5rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .9rem;
+  }
+  h2 { margin: 1.75rem 0 .625rem; font-size: 1.375rem; }
+  p { margin: 0 0 .75rem; }
+  a { color: var(--accent); text-underline-offset: .18em; }
+</style>
 </head>
 <body>
 <h1>Journey Privacy Policy</h1>
-<p>December 13, 2026</p>
+<time datetime="2026-12-13">December 13, 2026</time>
 <h2>Why the app needs access to your steps</h2>
 <p>With your permission, Journey reads daily step counts from Health Connect starting on the day you begin your journey. The app uses these counts to calculate how far you’ve walked, show your position on the virtual route and unlock stories along the way.</p>
 <p>The app does not write data to Health Connect or request access to your location.</p>
@@ -22,6 +67,6 @@
 <p>In Android settings, select Apps → Journey → Storage → Clear storage. If you restore the app from a backup, your saved progress may reappear.</p>
 <p>Your original step records will remain in Health Connect. You can delete them separately there.</p>
 <h2>Contact the developer</h2>
-<p>For privacy questions, email nikita.pivkin.dev@gmail.com.</p>
+<p>For privacy questions, email <a href="mailto:nikita.pivkin.dev@gmail.com">nikita.pivkin.dev@gmail.com</a>.</p>
 </body>
 </html>
