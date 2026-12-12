@@ -1,0 +1,7 @@
+issuer: https://token.actions.githubusercontent.com
+subject: repo:nikpivkin@100182843/journey@1494360687:ref:refs/heads/main
+claim_pattern:
+  workflow_ref: 'nikpivkin/journey/\.github/workflows/publish-privacy\.yaml@refs/heads/main'
+  event_name: 'push|workflow_dispatch'
+permissions:
+  contents: write
